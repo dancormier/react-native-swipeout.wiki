@@ -1,1 +1,1 @@
-#####[Prevent parent scroll during swipeout](https://github.com/dancormier/react-native-swipeout/wiki/How-to-prevent-parent-scroll-during-swipeout/_edit)
+#####[Prevent parent scroll during swipeout](https://github.com/dancormier/react-native-swipeout/wiki/Prevent-parent-scroll-during-swipeout/_edit)
