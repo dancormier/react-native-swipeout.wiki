@@ -1,4 +1,4 @@
-##Detect scrolling to prevent accidental swipeouts.
+##Detect scrolling to prevent accidental swipeouts
 
 ####Set an initial boolean state for scrolling
 
