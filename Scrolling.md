@@ -1,6 +1,6 @@
-##Detect scrolling to prevent accidental swipeouts
+## Detect scrolling to prevent accidental swipeouts
 
-####Set an initial boolean state for scrolling
+#### Set an initial boolean state for scrolling
 
 ```
 getInitialState: function() {
@@ -10,14 +10,14 @@ getInitialState: function() {
 }
 ```
 
-####Create a function to change scroll state
+#### Create a function to change scroll state
 ```
 _allowScroll: function(scrollEnabled) {
   this.setState({ scrollEnabled: scrollEnabled })
 },
 ```
 
-####Connect scrollEnabled prop to scroll state
+#### Connect scrollEnabled prop to scroll state
 `scrollEnabled` can be set for `ScrollView` or `ListView` and will disable scroll when set to false.
 Swipeout `scroll` returns false when swiping horizontally and true when swiping vertically.
 
