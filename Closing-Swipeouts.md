@@ -1,6 +1,6 @@
-##Close exposed Swipeouts when swiping
+## Close exposed Swipeouts when swiping
 
-####Set dataSource state
+#### Set dataSource state
 
 In this example, `rows` is sample data source.
 
@@ -15,7 +15,7 @@ getInitialState: function() {
 }
 ```
 
-####Add a function to update dataSource
+#### Add a function to update dataSource
 ```
 _updateDataSource: function(data) {
   this.setState({
@@ -24,7 +24,7 @@ _updateDataSource: function(data) {
 },
 ```
 
-####Add a function to set an active Swipeout row
+#### Add a function to set an active Swipeout row
 ```
 //  set active swipeout item
 _handleSwipeout: function(sectionID, rowID) {
@@ -36,7 +36,7 @@ _handleSwipeout: function(sectionID, rowID) {
 },
 ```
 
-####Add onOpen and close to Swipeout
+#### Add onOpen and close to Swipeout
 ```
 _renderRow: function (rowData: string, sectionID: number, rowID: number) {
   return <Swipeout
@@ -48,7 +48,7 @@ _renderRow: function (rowData: string, sectionID: number, rowID: number) {
 }
 ```
 
-####Render ListView
+#### Render ListView
 ```
 render: function() {
   return (
